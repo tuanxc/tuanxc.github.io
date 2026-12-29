@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dongjian7867 · 车载诊断软件开发者</title>
+  <meta name="description" content="dongjian7867 的个人主页：专注汽车诊断与车载总线（CAN / UDS / J1939 / OBD）的软件开发者，涉猎 Windows 桌面、Android 与 Web 工具。" />
+  <meta name="theme-color" content="#070b10" />
+  <meta property="og:title" content="dongjian7867 · 车载诊断软件开发者" />
+  <meta property="og:description" content="把车辆的每一帧数据，读明白、写可靠。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dongjian7867.github.io/personal-site/" />
+  <meta property="og:image" content="https://dongjian7867.github.io/personal-site/avatar.png" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <noscript><style>.reveal{opacity:1;transform:none}.hero-canvas{display:none}</style></noscript>
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- 顶部导航 -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="回到顶部">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="22" height="22"><path d="M8 43 H19 V21 H31 V43 H43 V21 H56" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand-text">dongjian<em>7867</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about" data-nav="about">关于</a>
+      <a href="#skills" data-nav="skills">技能</a>
+      <a href="#projects" data-nav="projects">项目</a>
+      <a href="#contact" data-nav="contact">联系</a>
+      <a class="nav-ext" href="https://github.com/dongjian7867" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- 首屏 -->
+    <section class="hero" id="top">
+      <canvas id="signalCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="status-line reveal"><span class="pulse-dot" aria-hidden="true"></span>OBD-II<span class="sep">/</span>CAN<span class="sep">/</span>UDS<span class="sep">/</span>J1939</p>
+          <h1 class="reveal" style="--d:.08s">把车辆的每一帧数据，<br /><span class="grad">读明白、写可靠。</span></h1>
+          <p class="hero-sub reveal" style="--d:.16s">
+            我是 <strong>dongjian7867</strong>，一名专注<strong>汽车诊断与车载总线</strong>的软件开发者。
+            从 Windows 桌面端（MFC）到 Android 应用，再到 Web 小工具——把复杂的车辆协议，做成稳定好用的产品。
+          </p>
+          <div class="hero-cta reveal" style="--d:.24s">
+            <a class="btn btn-primary" href="#projects">查看项目
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/dongjian7867" target="_blank" rel="noopener">GitHub 主页 <span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="hero-meta reveal" style="--d:.32s">
+            <li><span class="idx">01</span>Windows · Android · Web</li>
+            <li><span class="idx">02</span>CAN · UDS · J1939 · OBD</li>
+            <li><span class="idx">03</span>Since 2016 on GitHub</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.2s">
+          <div class="avatar-stage">
+            <div class="ring ring-a" aria-hidden="true"></div>
+            <div class="ring ring-b" aria-hidden="true"></div>
+            <div class="avatar-card" id="avatarCard">
+              <img src="avatar.png" alt="dongjian7867 的头像" width="460" height="460" />
+            </div>
+            <span class="chip chip-1">CAN</span>
+            <span class="chip chip-2">UDS</span>
+            <span class="chip chip-3">J1939</span>
+            <span class="chip chip-4">OBD</span>
+          </div>
+          <div class="avatar-caption"><span class="dot" aria-hidden="true"></span>@dongjian7867 · 车载诊断软件开发者</div>
+        </div>
+      </div>
+
+      <!-- 关键词滚动条 -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>CAN BUS</span><i>◇</i><span>UDS</span><i>◇</i><span>J1939</span><i>◇</i><span>OBD-II</span><i>◇</i><span>ISO-TP</span><i>◇</i><span>新能源诊断</span><i>◇</i><span>C++</span><i>◇</i><span>MFC</span><i>◇</i><span>Java</span><i>◇</i><span>Android</span><i>◇</i><span>Node.js</span><i>◇</i><span>Supabase</span><i>◇</i>
+          <span>CAN BUS</span><i>◇</i><span>UDS</span><i>◇</i><span>J1939</span><i>◇</i><span>OBD-II</span><i>◇</i><span>ISO-TP</span><i>◇</i><span>新能源诊断</span><i>◇</i><span>C++</span><i>◇</i><span>MFC</span><i>◇</i><span>Java</span><i>◇</i><span>Android</span><i>◇</i><span>Node.js</span><i>◇</i><span>Supabase</span><i>◇</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 关于 -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <span class="sec-no">01</span>
+        <h2>关于我</h2>
+        <span class="sec-line" aria-hidden="true"></span>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="reveal">
+            常年和「车」打交道：读故障码、刷写数据、解析总线报文、和 ECU 对话。
+            喜欢把协议文档里密密麻麻的字节，变成看得懂、点得动、跑得稳的软件。
+          </p>
+          <p class="reveal" style="--d:.08s">
+            做过 Windows 桌面端的诊断工具（MFC / C++），写过 Android 端的车辆管理 App，
+            也搭过基于 Serverless 的轻量 Web 小工具。涉及车型配置、电池包检测、新能源诊断、充电机与压缩机等模块。
+          </p>
+          <div class="about-points">
+            <div class="point reveal" style="--d:.1s">
+              <span class="point-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 12h4l2-6 4 12 2-6h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div><strong>协议层</strong><span>CAN / UDS / J1939 / OBD 诊断通信与状态机</span></div>
+            </div>
+            <div class="point reveal" style="--d:.18s">
+              <span class="point-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="4" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 20h8M12 16v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              <div><strong>桌面与移动</strong><span>Windows（MFC / C++）、Android 应用开发</span></div>
+            </div>
+            <div class="point reveal" style="--d:.26s">
+              <span class="point-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M13.5 4l-3 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div><strong>Web 工具</strong><span>Node.js · Serverless · Supabase 快速落地</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="terminal reveal" style="--d:.12s" id="terminal" aria-label="终端演示">
+          <div class="term-bar">
+            <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="term-title">can-monitor — dongjian7867</span>
+          </div>
+          <pre class="term-body"><code id="termCode"></code><span class="caret" id="termCaret" aria-hidden="true"></span></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 技能 -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <span class="sec-no">02</span>
+        <h2>技能栈</h2>
+        <span class="sec-line" aria-hidden="true"></span>
+      </div>
+      <div class="skills-grid">
+
+        <article class="skill-card reveal">
+          <div class="skill-top">
+            <span class="skill-ico ico-y" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 12h4l2-7 4 14 2-7h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>车载协议</h3>
+            <span class="skill-idx">A</span>
+          </div>
+          <p>与 ECU 对话的语言，从物理层到应用层都能拿下。</p>
+          <ul class="tags">
+            <li>CAN</li><li>UDS</li><li>J1939</li><li>OBD-II</li><li>ISO-TP</li><li>新能源诊断</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:.08s">
+          <div class="skill-top">
+            <span class="skill-ico ico-t" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M8 6 2 12l6 6M16 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>编程语言</h3>
+            <span class="skill-idx">B</span>
+          </div>
+          <p>桌面、移动、后端、脚本，按场景挑选趁手的工具。</p>
+          <ul class="tags">
+            <li>C++</li><li>C#</li><li>Java</li><li>JavaScript</li><li>SQL</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:.16s">
+          <div class="skill-top">
+            <span class="skill-ico ico-o" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="4" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 9h4M7 13h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>平台与框架</h3>
+            <span class="skill-idx">C</span>
+          </div>
+          <p>从客户端的窗口到云端的接口，都能独立搭起来。</p>
+          <ul class="tags">
+            <li>Windows / MFC</li><li>Android</li><li>Node.js</li><li>Vercel</li><li>Supabase</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:.24s">
+          <div class="skill-top">
+            <span class="skill-ico ico-g" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M14 6l7 6-7 6M10 18l-7-6 7-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>工具与日常</h3>
+            <span class="skill-idx">D</span>
+          </div>
+          <p>让修改、调试、发布都变得更快更稳的日常伙伴。</p>
+          <ul class="tags">
+            <li>Git</li><li>Visual Studio</li><li>VS Code</li><li>SQLite</li><li>调试与抓包</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 03 项目 -->
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <span class="sec-no">03</span>
+        <h2>项目</h2>
+        <span class="sec-line" aria-hidden="true"></span>
+      </div>
+      <div class="projects-grid">
+
+        <article class="proj-card reveal">
+          <a class="proj-visual vis-orange" href="https://dongjian7867.github.io/" target="_blank" rel="noopener" aria-label="打开 SmartOBD 下载页">
+            <img src="smartobd.png" alt="SmartOBD 图标" width="96" height="96" loading="lazy" />
+            <span class="visual-tag">Android APK</span>
+          </a>
+          <div class="proj-body">
+            <div class="proj-head">
+              <h3>SmartOBD</h3>
+              <a class="proj-arrow" href="https://dongjian7867.github.io/" target="_blank" rel="noopener" aria-label="打开 SmartOBD 下载页">↗</a>
+            </div>
+            <p>面向车主的智能车辆管理 App：提供车辆诊断、故障码读取与驾驶风格分析服务，并附带 Android 安装包下载页。</p>
+            <ul class="tags small">
+              <li>Android</li><li>OBD 诊断</li><li>驾驶分析</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj-card reveal" style="--d:.08s">
+          <a class="proj-visual vis-cyan" href="https://ble-jilu.vercel.app" target="_blank" rel="noopener" aria-label="打开 ble_jilu 在线体验">
+            <svg viewBox="0 0 240 120" width="240" height="120" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                <rect x="28" y="26" width="38" height="68" rx="8" />
+                <path d="M40 50h14M40 60h10M40 70h16" stroke-width="2" opacity=".55"/>
+                <path d="M92 44a24 24 0 0 1 0 32" />
+                <path d="M112 32a44 44 0 0 1 0 56" opacity=".7" />
+                <path d="M132 20a66 66 0 0 1 0 80" opacity=".4" />
+                <circle cx="186" cy="60" r="5" fill="currentColor" stroke="none"/>
+                <circle cx="186" cy="60" r="16" opacity=".45"/>
+                <circle cx="186" cy="60" r="28" opacity=".2"/>
+              </g>
+            </svg>
+            <span class="visual-tag">Serverless</span>
+          </a>
+          <div class="proj-body">
+            <div class="proj-head">
+              <h3>ble_jilu</h3>
+              <a class="proj-arrow" href="https://github.com/dongjian7867/ble_jilu" target="_blank" rel="noopener" aria-label="查看 ble_jilu 源码">↗</a>
+            </div>
+            <p>BLE 设备自动记录与上报：打开链接即把设备号、蓝牙地址写入 Supabase，自动去重并实时返回设备总数。</p>
+            <ul class="tags small">
+              <li>Node.js</li><li>Vercel</li><li>Supabase</li><li>BLE</li>
+            </ul>
+            <div class="proj-links">
+              <a href="https://ble-jilu.vercel.app" target="_blank" rel="noopener">在线体验 ↗</a>
+              <a href="https://github.com/dongjian7867/ble_jilu" target="_blank" rel="noopener">源码 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-card reveal" style="--d:.16s">
+          <a class="proj-visual vis-violet" href="https://github.com/dongjian7867/cw-android" target="_blank" rel="noopener" aria-label="查看 cw-android 仓库">
+            <svg viewBox="0 0 240 120" width="240" height="120" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M62 74 44 90l18 16" />
+                <path d="M96 74l18 16-18 16" />
+                <path d="M86 70l-14 40" opacity=".6"/>
+                <rect x="140" y="26" width="70" height="52" rx="10"/>
+                <path d="M156 26v-6M194 26v-6" opacity=".8"/>
+                <circle cx="163" cy="48" r="3.4" fill="currentColor" stroke="none"/>
+                <circle cx="187" cy="48" r="3.4" fill="currentColor" stroke="none"/>
+                <path d="M160 64c8 6 22 6 30 0" opacity=".8"/>
+              </g>
+            </svg>
+            <span class="visual-tag">Open Source</span>
+          </a>
+          <div class="proj-body">
+            <div class="proj-head">
+              <h3>cw-android</h3>
+              <a class="proj-arrow" href="https://github.com/dongjian7867/cw-android" target="_blank" rel="noopener" aria-label="查看 cw-android 仓库">↗</a>
+            </div>
+            <p>《The Busy Coder's Guide To Android Development》随书示例源码（Fork 自 commonsguy/cw-android，Java / Apache-2.0）。</p>
+            <ul class="tags small">
+              <li>Java</li><li>Android</li><li>Fork</li>
+            </ul>
+            <div class="proj-links">
+              <a href="https://github.com/dongjian7867/cw-android" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- GitHub 数据条 -->
+      <div class="gh-panel reveal">
+        <div class="gh-left">
+          <span class="gh-label">GITHUB</span>
+          <strong>@dongjian7867</strong>
+        </div>
+        <div class="gh-stats">
+          <div class="gh-stat"><b data-count="3" id="statRepos">3</b><span>公开仓库</span></div>
+          <div class="gh-stat"><b data-count="2016" data-plain="1" id="statSince">2016</b><span>加入 GitHub</span></div>
+          <div class="gh-stat"><b id="statFans">—</b><span>关注者</span></div>
+          <div class="gh-stat"><b id="statStars">—</b><span>获得 Star</span></div>
+        </div>
+        <a class="btn btn-ghost gh-btn" href="https://github.com/dongjian7867?tab=repositories" target="_blank" rel="noopener">查看全部仓库 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <!-- 04 联系 -->
+    <section class="section" id="contact">
+      <div class="section-head reveal">
+        <span class="sec-no">04</span>
+        <h2>联系我</h2>
+        <span class="sec-line" aria-hidden="true"></span>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-copy">
+          <h3>有车载诊断或工具开发的想法？<br /><span class="grad">聊聊。</span></h3>
+          <p>无论是项目合作、技术交流，还是发现了我代码里的 Bug，都欢迎通过邮件或 GitHub 找到我。</p>
+        </div>
+        <div class="contact-actions">
+          <div class="mail-row">
+            <span class="mail-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <code id="mailText">dongjian7867@126.com</code>
+            <button class="copy-btn" id="copyMail" type="button">复制邮箱</button>
+          </div>
+          <a class="mail-row link-row" href="https://github.com/dongjian7867" target="_blank" rel="noopener">
+            <span class="mail-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .26.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor"/></svg>
+            </span>
+            <code>github.com/dongjian7867</code>
+            <span class="copy-btn ghost-btn" aria-hidden="true">前往 ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© <span id="year">2026</span> dongjian7867</span>
+      <span class="footer-mid" aria-hidden="true">— 0x7E0 · 02 3E 00 —</span>
+      <a href="#top" class="footer-top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
