@@ -2,7 +2,7 @@
 
 新能源汽车诊断设备公司官网，纯静态网站（HTML / CSS / JavaScript），无任何构建步骤与第三方依赖。
 
-**在线地址：** https://tuanxc.github.io/personal-site/
+**在线地址：** https://tuanxc.github.io/
 
 ## 页面内容
 
