@@ -1,8 +1,8 @@
-# dongjian7867 · 个人主页
+# tuanxc · 个人主页
 
 个人静态网站，纯 HTML / CSS / JavaScript，无任何构建步骤与第三方依赖。
 
-**在线地址：** https://dongjian7867.github.io/personal-site/
+**在线地址：** https://tuanxc.github.io/personal-site/
 
 ## 内容
 

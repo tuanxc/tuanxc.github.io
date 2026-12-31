@@ -1,5 +1,5 @@
 /* ==========================================================================
-   dongjian7867 · 个人主页交互脚本（无任何第三方依赖）
+   tuanxc · 个人主页交互脚本（无任何第三方依赖）
    ========================================================================== */
 (function () {
   'use strict';
@@ -356,8 +356,8 @@
 
     var headers = { 'Accept': 'application/vnd.github+json' };
     Promise.all([
-      fetch('https://api.github.com/users/dongjian7867', { headers: headers }).then(function (r) { return r.ok ? r.json() : null; }),
-      fetch('https://api.github.com/users/dongjian7867/repos?per_page=100&sort=updated', { headers: headers }).then(function (r) { return r.ok ? r.json() : null; })
+      fetch('https://api.github.com/users/tuanxc', { headers: headers }).then(function (r) { return r.ok ? r.json() : null; }),
+      fetch('https://api.github.com/users/tuanxc/repos?per_page=100&sort=updated', { headers: headers }).then(function (r) { return r.ok ? r.json() : null; })
     ]).then(function (res) {
       var user = res[0];
       var repos = res[1];
