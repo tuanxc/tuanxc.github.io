@@ -181,7 +181,7 @@
       ctx.clearRect(0, 0, W, H);
 
       // 背景横向参考线
-      ctx.strokeStyle = 'rgba(255,255,255,0.035)';
+      ctx.strokeStyle = 'rgba(15, 23, 42, 0.05)';
       ctx.lineWidth = 1;
       for (var gy = 40; gy < H; gy += 64) {
         ctx.beginPath(); ctx.moveTo(0, gy + 0.5); ctx.lineTo(W, gy + 0.5); ctx.stroke();
@@ -193,7 +193,7 @@
         p.x += p.speed * dt;
         if (p.x > W + 120) p.x = -120;
         ctx.font = p.size + 'px Consolas, "Cascadia Code", monospace';
-        ctx.fillStyle = 'rgba(210, 225, 240,' + p.alpha.toFixed(3) + ')';
+        ctx.fillStyle = 'rgba(30, 55, 85,' + p.alpha.toFixed(3) + ')';
         ctx.fillText(p.text, p.x, p.y);
       });
 
@@ -201,15 +201,15 @@
       var yB = H * 0.78;
       var yA = H * 0.30;
       ctx.save();
-      drawWave(bitsB, offsets[1], yB, 14, 'rgba(61, 214, 196, 0.30)', 1.4, 22);
-      drawWave(bitsB, offsets[1] + 4000, yB + 74, 9, 'rgba(61, 214, 196, 0.16)', 1, 15);
+      drawWave(bitsB, offsets[1], yB, 14, 'rgba(13, 148, 136, 0.34)', 1.4, 22);
+      drawWave(bitsB, offsets[1] + 4000, yB + 74, 9, 'rgba(13, 148, 136, 0.18)', 1, 15);
 
-      // 通道 A：黄色方波（上层，主信号）
-      ctx.shadowColor = 'rgba(242, 214, 75, 0.55)';
-      ctx.shadowBlur = 10;
-      drawWave(bitsA, offsets[0], yA, 20, 'rgba(242, 214, 75, 0.44)', 1.8, 26);
+      // 通道 A：琥珀色方波（上层，主信号）
+      ctx.shadowColor = 'rgba(202, 138, 4, 0.35)';
+      ctx.shadowBlur = 8;
+      drawWave(bitsA, offsets[0], yA, 20, 'rgba(202, 138, 4, 0.46)', 1.8, 26);
       ctx.restore();
-      drawWave(bitsA, offsets[0] + 5200, yA + 70, 10, 'rgba(242, 214, 75, 0.16)', 1.2, 17);
+      drawWave(bitsA, offsets[0] + 5200, yA + 70, 10, 'rgba(202, 138, 4, 0.20)', 1.2, 17);
 
       rafId = window.requestAnimationFrame(frame);
     }
@@ -230,8 +230,8 @@
     if (prefersReduced) {
       // 静态画一帧
       ctx.clearRect(0, 0, W, H);
-      drawWave(bitsB, 0, H * 0.78, 14, 'rgba(61, 214, 196, 0.26)', 1.4, 22);
-      drawWave(bitsA, 0, H * 0.30, 20, 'rgba(242, 214, 75, 0.36)', 1.8, 26);
+      drawWave(bitsB, 0, H * 0.78, 14, 'rgba(13, 148, 136, 0.30)', 1.4, 22);
+      drawWave(bitsA, 0, H * 0.30, 20, 'rgba(202, 138, 4, 0.40)', 1.8, 26);
     } else {
       start();
       if ('IntersectionObserver' in window && hero) {
