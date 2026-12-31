@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>tuanxc · 车载诊断软件开发者</title>
-  <meta name="description" content="tuanxc 的个人主页：专注汽车诊断与车载总线（CAN / UDS / J1939 / OBD）的软件开发者，涉猎 Windows 桌面、Android 与 Web 工具。" />
+  <title>途安修车 · 新能源汽车诊断仪｜电池包 · OBC · 压缩机专项检测</title>
+  <meta name="description" content="途安修车专注新能源汽车诊断仪与检测设备，提供整车三电系统诊断、电池包检测、车载充电机（OBC）与电动压缩机专项诊断，并分享实用的汽车诊断知识。" />
+  <meta name="keywords" content="新能源汽车诊断仪,电池包检测仪,OBC诊断,电动压缩机诊断,汽车诊断知识,途安修车" />
   <meta name="theme-color" content="#070b10" />
-  <meta property="og:title" content="tuanxc · 车载诊断软件开发者" />
-  <meta property="og:description" content="把车辆的每一帧数据，读明白、写可靠。" />
+  <meta property="og:title" content="途安修车 · 新能源汽车诊断仪" />
+  <meta property="og:description" content="让新能源车诊断，更简单、更精准。" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://tuanxc.github.io/personal-site/" />
-  <meta property="og:image" content="https://tuanxc.github.io/personal-site/avatar.png" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="stylesheet" href="style.css" />
-  <noscript><style>.reveal{opacity:1;transform:none}.hero-canvas{display:none}</style></noscript>
+  <noscript><style>.reveal{opacity:1;transform:none}.hero-canvas{display:none}.know-body{max-height:none;opacity:1;margin-top:14px}</style></noscript>
 </head>
 <body>
 
@@ -21,18 +21,19 @@
 
   <!-- 顶部导航 -->
   <header class="nav" id="nav">
-    <a class="brand" href="#top" aria-label="回到顶部">
+    <a class="brand" href="#top" aria-label="途安修车 · 回到顶部">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 64 64" width="22" height="22"><path d="M8 43 H19 V21 H31 V43 H43 V21 H56" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </span>
-      <span class="brand-text">dongjian<em>7867</em></span>
+      <span class="brand-text">途安<em>修车</em></span>
     </a>
     <nav class="nav-links" id="navLinks" aria-label="主导航">
-      <a href="#about" data-nav="about">关于</a>
-      <a href="#skills" data-nav="skills">技能</a>
-      <a href="#projects" data-nav="projects">项目</a>
-      <a href="#contact" data-nav="contact">联系</a>
-      <a class="nav-ext" href="https://github.com/tuanxc" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="#products" data-nav="products">产品中心</a>
+      <a href="#knowledge" data-nav="knowledge">诊断知识</a>
+      <a href="#support" data-nav="support">服务支持</a>
+      <a href="#about" data-nav="about">关于我们</a>
+      <a href="#contact" data-nav="contact">联系我们</a>
+      <a class="nav-cta" href="#contact">获取报价</a>
     </nav>
     <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span><span></span>
@@ -47,301 +48,519 @@
 
       <div class="hero-inner">
         <div class="hero-copy">
-          <p class="status-line reveal"><span class="pulse-dot" aria-hidden="true"></span>OBD-II<span class="sep">/</span>CAN<span class="sep">/</span>UDS<span class="sep">/</span>J1939</p>
-          <h1 class="reveal" style="--d:.08s">把车辆的每一帧数据，<br /><span class="grad">读明白、写可靠。</span></h1>
+          <p class="status-line reveal"><span class="pulse-dot" aria-hidden="true"></span>新能源汽车诊断<span class="sep">/</span>电池包<span class="sep">/</span>OBC<span class="sep">/</span>压缩机</p>
+          <h1 class="reveal" style="--d:.08s">让新能源车诊断，<br /><span class="grad">更简单、更精准。</span></h1>
           <p class="hero-sub reveal" style="--d:.16s">
-            我是 <strong>tuanxc</strong>，一名专注<strong>汽车诊断与车载总线</strong>的软件开发者。
-            从 Windows 桌面端（MFC）到 Android 应用，再到 Web 小工具——把复杂的车辆协议，做成稳定好用的产品。
+            <strong>途安修车</strong>专注于<strong>新能源汽车诊断仪</strong>与检测设备，覆盖电池包、电机电控、车载充电机（OBC）、电动压缩机等核心系统，助力修理厂与技师高效排障。
           </p>
           <div class="hero-cta reveal" style="--d:.24s">
-            <a class="btn btn-primary" href="#projects">查看项目
+            <a class="btn btn-primary" href="#products">查看产品
               <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <a class="btn btn-ghost" href="https://github.com/tuanxc" target="_blank" rel="noopener">GitHub 主页 <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#knowledge">诊断知识</a>
           </div>
           <ul class="hero-meta reveal" style="--d:.32s">
-            <li><span class="idx">01</span>Windows · Android · Web</li>
-            <li><span class="idx">02</span>CAN · UDS · J1939 · OBD</li>
-            <li><span class="idx">03</span>Since 2016 on GitHub</li>
+            <li><span class="idx">01</span>新能源整车 · 三电系统诊断</li>
+            <li><span class="idx">02</span>电池包 · OBC · 压缩机专项检测</li>
+            <li><span class="idx">03</span>持续升级 · 技术与培训支持</li>
           </ul>
         </div>
 
+        <!-- 诊断仪界面示意 -->
         <div class="hero-visual reveal" style="--d:.2s">
-          <div class="avatar-stage">
+          <div class="device-stage">
             <div class="ring ring-a" aria-hidden="true"></div>
             <div class="ring ring-b" aria-hidden="true"></div>
-            <div class="avatar-card" id="avatarCard">
-              <img src="avatar.png" alt="tuanxc 的头像" width="460" height="460" />
+            <div class="device-card" id="deviceCard" aria-label="新能源诊断仪数据界面示意">
+              <div class="device-top">
+                <span class="device-brand">途安诊断</span>
+                <span class="device-pill">新能源 · 实时数据</span>
+              </div>
+              <div class="device-screen">
+                <div class="scr-head">
+                  <div class="scr-sys">
+                    <span class="scr-k">电池包 · BMS</span>
+                    <strong>SOH 96%</strong>
+                  </div>
+                  <span class="scr-ok"><i aria-hidden="true"></i>通信正常</span>
+                </div>
+                <div class="scr-bar" aria-hidden="true"><i style="width:96%"></i></div>
+                <ul class="scr-rows">
+                  <li><span>总电压</span><b>386.5 V</b></li>
+                  <li><span>剩余电量 SOC</span><b>62%</b></li>
+                  <li><span>单体压差</span><b class="ok">12 mV</b></li>
+                  <li><span>绝缘电阻</span><b>1200 MΩ</b></li>
+                </ul>
+                <div class="scr-dtc">
+                  <span class="dtc-cap">当前故障码 · 1 个</span>
+                  <div class="dtc-item"><code>P0AA6</code><span>高压系统绝缘故障</span><em>当前</em></div>
+                </div>
+              </div>
+              <div class="device-tabs" aria-hidden="true">
+                <span class="on">电池包</span><span>OBC</span><span>压缩机</span><span>电机</span>
+              </div>
             </div>
-            <span class="chip chip-1">CAN</span>
-            <span class="chip chip-2">UDS</span>
-            <span class="chip chip-3">J1939</span>
-            <span class="chip chip-4">OBD</span>
+            <span class="chip chip-1">BMS</span>
+            <span class="chip chip-2">OBC</span>
+            <span class="chip chip-3">MCU</span>
+            <span class="chip chip-4">DTC</span>
           </div>
-          <div class="avatar-caption"><span class="dot" aria-hidden="true"></span>@tuanxc · 车载诊断软件开发者</div>
+          <div class="device-caption"><span class="dot" aria-hidden="true"></span>新能源诊断仪 · 三电系统一机检测</div>
         </div>
       </div>
 
       <!-- 关键词滚动条 -->
       <div class="ticker" aria-hidden="true">
         <div class="ticker-track">
-          <span>CAN BUS</span><i>◇</i><span>UDS</span><i>◇</i><span>J1939</span><i>◇</i><span>OBD-II</span><i>◇</i><span>ISO-TP</span><i>◇</i><span>新能源诊断</span><i>◇</i><span>C++</span><i>◇</i><span>MFC</span><i>◇</i><span>Java</span><i>◇</i><span>Android</span><i>◇</i><span>Node.js</span><i>◇</i><span>Supabase</span><i>◇</i>
-          <span>CAN BUS</span><i>◇</i><span>UDS</span><i>◇</i><span>J1939</span><i>◇</i><span>OBD-II</span><i>◇</i><span>ISO-TP</span><i>◇</i><span>新能源诊断</span><i>◇</i><span>C++</span><i>◇</i><span>MFC</span><i>◇</i><span>Java</span><i>◇</i><span>Android</span><i>◇</i><span>Node.js</span><i>◇</i><span>Supabase</span><i>◇</i>
+          <span>新能源汽车诊断</span><i>◇</i><span>电池包检测</span><i>◇</i><span>BMS</span><i>◇</i><span>车载充电机 OBC</span><i>◇</i><span>电动压缩机</span><i>◇</i><span>电机电控</span><i>◇</i><span>CAN 总线</span><i>◇</i><span>UDS</span><i>◇</i><span>OBD-II</span><i>◇</i><span>J1939</span><i>◇</i><span>数据流</span><i>◇</i><span>动作测试</span><i>◇</i><span>绝缘检测</span><i>◇</i>
+          <span>新能源汽车诊断</span><i>◇</i><span>电池包检测</span><i>◇</i><span>BMS</span><i>◇</i><span>车载充电机 OBC</span><i>◇</i><span>电动压缩机</span><i>◇</i><span>电机电控</span><i>◇</i><span>CAN 总线</span><i>◇</i><span>UDS</span><i>◇</i><span>OBD-II</span><i>◇</i><span>J1939</span><i>◇</i><span>数据流</span><i>◇</i><span>动作测试</span><i>◇</i><span>绝缘检测</span><i>◇</i>
         </div>
       </div>
     </section>
 
-    <!-- 01 关于 -->
-    <section class="section" id="about">
+    <!-- 01 产品中心 -->
+    <section class="section" id="products">
       <div class="section-head reveal">
         <span class="sec-no">01</span>
-        <h2>关于我</h2>
+        <h2>产品中心</h2>
         <span class="sec-line" aria-hidden="true"></span>
       </div>
-      <div class="about-grid">
-        <div class="about-text">
-          <p class="reveal">
-            常年和「车」打交道：读故障码、刷写数据、解析总线报文、和 ECU 对话。
-            喜欢把协议文档里密密麻麻的字节，变成看得懂、点得动、跑得稳的软件。
-          </p>
-          <p class="reveal" style="--d:.08s">
-            做过 Windows 桌面端的诊断工具（MFC / C++），写过 Android 端的车辆管理 App，
-            也搭过基于 Serverless 的轻量 Web 小工具。涉及车型配置、电池包检测、新能源诊断、充电机与压缩机等模块。
-          </p>
-          <div class="about-points">
-            <div class="point reveal" style="--d:.1s">
-              <span class="point-ico" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 12h4l2-6 4 12 2-6h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-              <div><strong>协议层</strong><span>CAN / UDS / J1939 / OBD 诊断通信与状态机</span></div>
+      <p class="section-lead reveal">
+        围绕新能源汽车维修场景，途安修车提供从整车到三电的成套诊断设备，适合综合修理厂、新能源专修店与汽修院校。
+      </p>
+
+      <div class="products-grid">
+
+        <article class="prod-card reveal">
+          <div class="prod-visual pv-yellow">
+            <span class="visual-tag">主推产品</span>
+            <svg viewBox="0 0 200 140" width="200" height="140" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="38" y="12" width="124" height="90" rx="12" />
+                <path d="M38 28h124" opacity=".45" />
+                <path d="M54 68h14l9-22 12 38 10-26 7 10h28" stroke-width="3.4" />
+                <path d="M72 120h56" opacity=".55" />
+                <path d="M86 102v12M114 102v12" opacity=".55" />
+              </g>
+              <circle cx="48" cy="22" r="2.6" fill="currentColor" />
+              <circle cx="57" cy="22" r="2.6" fill="currentColor" opacity=".55" />
+            </svg>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>途安新能源诊断仪</h3>
+              <span class="prod-badge">整车版</span>
             </div>
-            <div class="point reveal" style="--d:.18s">
-              <span class="point-ico" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="4" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 20h8M12 16v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              </span>
-              <div><strong>桌面与移动</strong><span>Windows（MFC / C++）、Android 应用开发</span></div>
-            </div>
-            <div class="point reveal" style="--d:.26s">
-              <span class="point-ico" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M13.5 4l-3 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </span>
-              <div><strong>Web 工具</strong><span>Node.js · Serverless · Supabase 快速落地</span></div>
+            <p>面向新能源整车的专业诊断设备，覆盖电池包、电机、电控、车载充电机、电动压缩机等系统，集故障码读取、数据流分析、动作测试于一体。</p>
+            <ul class="spec-list">
+              <li>主流新能源车型覆盖，车型数据持续更新</li>
+              <li>三电系统深度诊断：读码 / 清码 / 数据流 / 动作测试</li>
+              <li>中文界面、向导式流程，新手技师也能快速上手</li>
+            </ul>
+            <div class="prod-foot">
+              <ul class="tags small"><li>整车诊断</li><li>三电系统</li><li>持续升级</li></ul>
+              <a class="prod-cta" href="#contact">咨询报价 →</a>
             </div>
           </div>
-        </div>
+        </article>
 
-        <div class="terminal reveal" style="--d:.12s" id="terminal" aria-label="终端演示">
+        <article class="prod-card reveal" style="--d:.08s">
+          <div class="prod-visual pv-cyan">
+            <span class="visual-tag">电池包专项</span>
+            <svg viewBox="0 0 200 140" width="200" height="140" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="30" y="36" width="132" height="68" rx="14" />
+                <path d="M162 58v24" stroke-width="5" />
+                <path d="M56 36v68M80 36v68M104 36v68M128 36v68" opacity=".25" />
+                <path d="M98 48l-14 24h20l-10 22" stroke-width="3.4" />
+              </g>
+            </svg>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>电池包检测仪</h3>
+              <span class="prod-badge">电池包</span>
+            </div>
+            <p>针对动力电池包的专项检测设备，把单体电压、压差、内阻与 SOH 健康度变成看得懂的检测报告。</p>
+            <ul class="spec-list">
+              <li>单体电压与压差检测，快速定位短板电芯</li>
+              <li>电池包 SOH 健康度评估与容量测试</li>
+              <li>充放电过程数据记录，导出检测报告</li>
+            </ul>
+            <div class="prod-foot">
+              <ul class="tags small"><li>电池包</li><li>SOH</li><li>压差检测</li></ul>
+              <a class="prod-cta" href="#contact">咨询报价 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod-card reveal" style="--d:.08s">
+          <div class="prod-visual pv-orange">
+            <span class="visual-tag">充电系统</span>
+            <svg viewBox="0 0 200 140" width="200" height="140" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="48" y="20" width="52" height="88" rx="12" />
+                <path d="M74 44l-12 22h17l-9 22" stroke-width="3.4" />
+                <path d="M100 52h22a12 12 0 0 1 12 12v8" />
+                <rect x="122" y="72" width="30" height="22" rx="7" />
+                <path d="M130 94v14M144 94v14" />
+              </g>
+            </svg>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>充电系统诊断包</h3>
+              <span class="prod-badge">OBC</span>
+            </div>
+            <p>覆盖交流慢充与直流快充相关系统，对车载充电机（OBC）、DC-DC、充电口进行故障诊断与数据监测。</p>
+            <ul class="spec-list">
+              <li>OBC 故障码读取与关键数据流监测</li>
+              <li>CC / CP 握手信号与充电使能状态查看</li>
+              <li>快充通信排查，快速区分桩端与车端问题</li>
+            </ul>
+            <div class="prod-foot">
+              <ul class="tags small"><li>OBC</li><li>DC-DC</li><li>充电口</li></ul>
+              <a class="prod-cta" href="#contact">咨询报价 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod-card reveal" style="--d:.16s">
+          <div class="prod-visual pv-violet">
+            <span class="visual-tag">空调系统</span>
+            <svg viewBox="0 0 200 140" width="200" height="140" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="100" cy="70" r="38" />
+                <path d="M100 46v48M79 58l42 24M121 58l-42 24" />
+                <circle cx="100" cy="70" r="5.5" fill="currentColor" stroke="none" />
+              </g>
+            </svg>
+          </div>
+          <div class="prod-body">
+            <div class="prod-head">
+              <h3>电动压缩机诊断包</h3>
+              <span class="prod-badge">压缩机</span>
+            </div>
+            <p>针对电动压缩机及其控制器的专项诊断，不制冷、报绝缘或通信故障时，先读数据再判断。</p>
+            <ul class="spec-list">
+              <li>压缩机控制器故障码读取与清除</li>
+              <li>母线电压、目标/实际转速、电流等数据流</li>
+              <li>高压互锁与通信状态检查</li>
+            </ul>
+            <div class="prod-foot">
+              <ul class="tags small"><li>电动压缩机</li><li>高压互锁</li><li>数据流</li></ul>
+              <a class="prod-cta" href="#contact">咨询报价 →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="prod-note reveal">
+        <span class="prod-note-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 3l7 4v5c0 4.4-3 8.2-7 9-4-.8-7-4.6-7-9V7l7-4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <p><strong>全系产品均提供：</strong>选型指导 · 使用培训 · 远程技术支持 · 软件与车型数据持续升级</p>
+        <a class="prod-cta" href="#contact">获取产品方案 →</a>
+      </div>
+    </section>
+
+    <!-- 02 诊断知识 -->
+    <section class="section" id="knowledge">
+      <div class="section-head reveal">
+        <span class="sec-no">02</span>
+        <h2>诊断知识</h2>
+        <span class="sec-line" aria-hidden="true"></span>
+      </div>
+      <p class="section-lead reveal">
+        从故障码到数据流，从电池包到充电系统——整理一线新能源维修最常用的诊断思路，供技师朋友参考。
+      </p>
+
+      <!-- 诊断实况演示 -->
+      <div class="demo-panel reveal">
+        <div class="demo-copy">
+          <span class="k-cat">诊断实况</span>
+          <h3>一次电池包检测，屏幕上会发生什么？</h3>
+          <p>连接车辆后，诊断仪自动识别车型与系统，读取故障码与关键数据流，并给出量化的检测结论。</p>
+          <ul class="demo-points">
+            <li>自动识别车型与系统</li>
+            <li>故障码 + 数据流同步读取</li>
+            <li>关键指标一目了然，可生成报告</li>
+          </ul>
+        </div>
+        <div class="terminal" id="terminal" aria-label="诊断仪输出演示">
           <div class="term-bar">
             <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <span class="term-title">can-monitor — tuanxc</span>
+            <span class="term-title">tuan-diag — 途安诊断</span>
           </div>
           <pre class="term-body"><code id="termCode"></code><span class="caret" id="termCaret" aria-hidden="true"></span></pre>
         </div>
       </div>
+
+      <!-- 知识卡片 -->
+      <div class="know-grid">
+
+        <article class="know-card reveal">
+          <div class="know-meta"><span class="k-cat">诊断入门</span><span class="k-time">3 分钟阅读</span></div>
+          <h3>故障码（DTC）和数据流，到底先看哪一个？</h3>
+          <p class="know-sum">故障码告诉你“哪里报错”，数据流告诉你“现在怎么样”。分清当前码和历史码，能少走很多弯路。</p>
+          <div class="know-body">
+            <p>故障码（DTC）是控制单元在检测到异常时记录下来的“结果”。车辆报故障后，第一步是读出全部故障码，看清它出现在哪个系统、是当前故障还是历史故障。</p>
+            <p>当前码意味着故障此刻仍然存在；历史码则可能只是偶发记录，或者修好之后留下的“旧账”。清掉当前码再复现，往往比盯着历史码猜测更有效。</p>
+            <p>看完码别急着清码：先记录冻结帧，再进入对应系统读数据流，用实时数值去印证故障码的判断。</p>
+            <ul class="k-points">
+              <li>先读码定位系统，再看数据流验证</li>
+              <li>清码前先保存冻结帧与数据流截图</li>
+              <li>修完后路试复现，确认当前码不再出现</li>
+            </ul>
+          </div>
+          <button class="know-toggle" type="button" aria-expanded="false">阅读全文 <span aria-hidden="true">↓</span></button>
+        </article>
+
+        <article class="know-card reveal" style="--d:.08s">
+          <div class="know-meta"><span class="k-cat">电池包</span><span class="k-time">4 分钟阅读</span></div>
+          <h3>压差、内阻、SOH：看懂电池健康的三把尺子</h3>
+          <p class="know-sum">单体压差、内阻与 SOH 是评估电池包状态的三个核心指标，读懂它们才知道电池包“还剩多少健康度”。</p>
+          <div class="know-body">
+            <p>压差是同一时刻单体最高电压与最低电压的差值。压差过大，通常说明电芯一致性变差——充放电时最先“顶到上限”或“跌到下限”的，就是那块短板电芯。</p>
+            <p>内阻反映电芯“发力”时的吃力程度。内阻偏高的单体，在大电流放电时压降更明显、发热也更多。SOH 则是当前可用容量与额定容量的比值，是电池包整体健康度最直观的数字。</p>
+            <p>三者要放在一起看：静置看压差，负载看内阻与压降，结合 SOH 才能判断是均衡问题、单体老化，还是整个电池包进入了衰减期。</p>
+            <ul class="k-points">
+              <li>静置压差看一致性，大电流放电看内阻与压降</li>
+              <li>关注短板单体，而不是只看平均值</li>
+              <li>SOH 明显下降时，建议做完整的充放电容量测试</li>
+            </ul>
+          </div>
+          <button class="know-toggle" type="button" aria-expanded="false">阅读全文 <span aria-hidden="true">↓</span></button>
+        </article>
+
+        <article class="know-card reveal">
+          <div class="know-meta"><span class="k-cat">充电系统</span><span class="k-time">4 分钟阅读</span></div>
+          <h3>OBC 不充电，先查哪几路？</h3>
+          <p class="know-sum">插枪不充电，问题可能出在充电枪、CC/CP 信号、车载充电机，或者 BMS。按顺序排查最快。</p>
+          <div class="know-body">
+            <p>交流慢充时，充电枪的 CC 和 CP 信号先完成“握手”，确认连接正常且车辆允许充电后，车载充电机（OBC）才开始工作。任何一环没通过，OBC 都不会启动充电。</p>
+            <p>因此排查顺序建议是：先检查充电枪与插座、CC/CP 信号，再读 OBC 的故障码与数据流（输入电压、充电电流、使能状态），最后看 BMS 侧是否允许充电。</p>
+            <p>直流快充不经过 OBC，由充电桩与 BMS 直接通信。快充失败时，要重点看通信报文和 BMS 的充电允许条件。</p>
+            <ul class="k-points">
+              <li>交流慢充：CC/CP → OBC → BMS，逐级排查</li>
+              <li>直流快充：重点看充电桩与 BMS 之间的通信</li>
+              <li>先读码、再看使能与数据流，避免盲目换件</li>
+            </ul>
+          </div>
+          <button class="know-toggle" type="button" aria-expanded="false">阅读全文 <span aria-hidden="true">↓</span></button>
+        </article>
+
+        <article class="know-card reveal" style="--d:.08s">
+          <div class="know-meta"><span class="k-cat">电动压缩机</span><span class="k-time">4 分钟阅读</span></div>
+          <h3>空调不制冷，就一定是压缩机坏了吗？</h3>
+          <p class="know-sum">电动压缩机自带控制器，高压互锁、通信、供电任何一路异常都可能表现为“不制冷”。</p>
+          <div class="know-body">
+            <p>电动压缩机由高压电直接驱动，并带有控制器。不制冷，或者报“绝缘故障”“通信超时”“高压互锁故障”都很常见，不一定代表压缩机本体损坏。</p>
+            <p>建议先读压缩机控制器的故障码与数据流：母线电压是否正常、目标转速与实际转速差多少、压缩机电流是否在合理范围；再检查高压互锁回路、低压供电与 CAN 通信线束。</p>
+            <p>只有在供电、通信、互锁都正常的前提下，才通过动作测试或替换法判断压缩机本体。另外，制冷剂不足同样会导致不制冷，别忘了查机械侧。</p>
+            <ul class="k-points">
+              <li>先读故障码与数据流，再判断是否换件</li>
+              <li>重点看母线电压、转速、电流、高压互锁</li>
+              <li>制冷剂与管路同样要排查</li>
+            </ul>
+          </div>
+          <button class="know-toggle" type="button" aria-expanded="false">阅读全文 <span aria-hidden="true">↓</span></button>
+        </article>
+
+        <article class="know-card reveal">
+          <div class="know-meta"><span class="k-cat">总线协议</span><span class="k-time">5 分钟阅读</span></div>
+          <h3>CAN、UDS、OBD-II 到底是什么关系？</h3>
+          <p class="know-sum">三者不在一个层级：OBD-II 是接口与排放诊断标准，CAN 是底层总线，UDS 则是统一的诊断服务协议。</p>
+          <div class="know-body">
+            <p>OBD-II 规定了诊断座的针脚定义和一组标准服务（如读故障码、读数据流）。很多车的 OBD 接口底层跑的就是 CAN 总线，常见速率为 500 kbit/s。</p>
+            <p>UDS（ISO 14229）是功能更强大的统一诊断服务协议：读故障码、读数据流、动作测试、写入编码与刷写都依赖它。运行在 CAN 之上时，通常配合 ISO-TP 传输层来拆装长报文。</p>
+            <p>J1939 则主要用于商用车、工程机械等重型车辆，定义了更完整的报文格式与参数组。修新能源乘用车，重点掌握 CAN + UDS + OBD-II 就够了。</p>
+            <ul class="k-points">
+              <li>OBD-II：诊断接口 + 排放相关的标准服务</li>
+              <li>CAN：底层总线，负责报文如何“上路”</li>
+              <li>UDS：统一诊断服务，功能最全</li>
+            </ul>
+          </div>
+          <button class="know-toggle" type="button" aria-expanded="false">阅读全文 <span aria-hidden="true">↓</span></button>
+        </article>
+
+        <article class="know-card reveal" style="--d:.08s">
+          <div class="know-meta"><span class="k-cat">维修安全</span><span class="k-time">3 分钟阅读</span></div>
+          <h3>新能源车高压维修的几条安全铁律</h3>
+          <p class="know-sum">新能源车带有数百伏的高压系统，任何检测前都要先确认“断电、验电、防护”三件事。</p>
+          <div class="know-body">
+            <p>动高压部件之前，先关闭电源、拔下维修开关（或按厂家规范断开高压），等待足够的放电时间，再用合格的高压验电设备确认无电。</p>
+            <p>作业时佩戴绝缘手套，使用绝缘工具，并设置警示隔离；严禁徒手触碰橙色高压线束与接插件，也不要单人独自作业。</p>
+            <p>诊断仪可以安全读取数据流与故障码，但只要涉及拆装高压部件，就要严格按车型维修手册的流程执行。</p>
+            <ul class="k-points">
+              <li>断电、等待放电、验电，一样都不能少</li>
+              <li>绝缘手套 + 绝缘工具 + 警示隔离</li>
+              <li>拆装高压部件以厂家维修手册为准</li>
+            </ul>
+          </div>
+          <button class="know-toggle" type="button" aria-expanded="false">阅读全文 <span aria-hidden="true">↓</span></button>
+        </article>
+
+      </div>
     </section>
 
-    <!-- 02 技能 -->
-    <section class="section" id="skills">
-      <div class="section-head reveal">
-        <span class="sec-no">02</span>
-        <h2>技能栈</h2>
-        <span class="sec-line" aria-hidden="true"></span>
-      </div>
-      <div class="skills-grid">
-
-        <article class="skill-card reveal">
-          <div class="skill-top">
-            <span class="skill-ico ico-y" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 12h4l2-7 4 14 2-7h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <h3>车载协议</h3>
-            <span class="skill-idx">A</span>
-          </div>
-          <p>与 ECU 对话的语言，从物理层到应用层都能拿下。</p>
-          <ul class="tags">
-            <li>CAN</li><li>UDS</li><li>J1939</li><li>OBD-II</li><li>ISO-TP</li><li>新能源诊断</li>
-          </ul>
-        </article>
-
-        <article class="skill-card reveal" style="--d:.08s">
-          <div class="skill-top">
-            <span class="skill-ico ico-t" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M8 6 2 12l6 6M16 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <h3>编程语言</h3>
-            <span class="skill-idx">B</span>
-          </div>
-          <p>桌面、移动、后端、脚本，按场景挑选趁手的工具。</p>
-          <ul class="tags">
-            <li>C++</li><li>C#</li><li>Java</li><li>JavaScript</li><li>SQL</li>
-          </ul>
-        </article>
-
-        <article class="skill-card reveal" style="--d:.16s">
-          <div class="skill-top">
-            <span class="skill-ico ico-o" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="4" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 9h4M7 13h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </span>
-            <h3>平台与框架</h3>
-            <span class="skill-idx">C</span>
-          </div>
-          <p>从客户端的窗口到云端的接口，都能独立搭起来。</p>
-          <ul class="tags">
-            <li>Windows / MFC</li><li>Android</li><li>Node.js</li><li>Vercel</li><li>Supabase</li>
-          </ul>
-        </article>
-
-        <article class="skill-card reveal" style="--d:.24s">
-          <div class="skill-top">
-            <span class="skill-ico ico-g" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M14 6l7 6-7 6M10 18l-7-6 7-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <h3>工具与日常</h3>
-            <span class="skill-idx">D</span>
-          </div>
-          <p>让修改、调试、发布都变得更快更稳的日常伙伴。</p>
-          <ul class="tags">
-            <li>Git</li><li>Visual Studio</li><li>VS Code</li><li>SQLite</li><li>调试与抓包</li>
-          </ul>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- 03 项目 -->
-    <section class="section" id="projects">
+    <!-- 03 服务支持 -->
+    <section class="section" id="support">
       <div class="section-head reveal">
         <span class="sec-no">03</span>
-        <h2>项目</h2>
+        <h2>服务支持</h2>
         <span class="sec-line" aria-hidden="true"></span>
       </div>
-      <div class="projects-grid">
+      <p class="section-lead reveal">
+        买诊断仪，更是买一份长期的保障。从选型到上手，再到日常排障，途安修车一直在你身边。
+      </p>
 
-        <article class="proj-card reveal">
-          <a class="proj-visual vis-orange" href="https://tuanxc.github.io/" target="_blank" rel="noopener" aria-label="打开 SmartOBD 下载页">
-            <img src="smartobd.png" alt="SmartOBD 图标" width="96" height="96" loading="lazy" />
-            <span class="visual-tag">Android APK</span>
-          </a>
-          <div class="proj-body">
-            <div class="proj-head">
-              <h3>SmartOBD</h3>
-              <a class="proj-arrow" href="https://tuanxc.github.io/" target="_blank" rel="noopener" aria-label="打开 SmartOBD 下载页">↗</a>
-            </div>
-            <p>面向车主的智能车辆管理 App：提供车辆诊断、故障码读取与驾驶风格分析服务，并附带 Android 安装包下载页。</p>
-            <ul class="tags small">
-              <li>Android</li><li>OBD 诊断</li><li>驾驶分析</li>
-            </ul>
+      <div class="support-grid">
+
+        <article class="support-card reveal">
+          <div class="support-top">
+            <span class="support-ico ico-y" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M8 4h8l3 3v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 11h8M8 15h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>选型指导</h3>
+            <span class="support-idx">01</span>
           </div>
+          <p>根据你的业务类型与常修车型，帮你配到“够用不浪费”的设备方案。</p>
         </article>
 
-        <article class="proj-card reveal" style="--d:.08s">
-          <a class="proj-visual vis-cyan" href="https://ble-jilu.vercel.app" target="_blank" rel="noopener" aria-label="打开 ble_jilu 在线体验">
-            <svg viewBox="0 0 240 120" width="240" height="120" aria-hidden="true">
-              <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
-                <rect x="28" y="26" width="38" height="68" rx="8" />
-                <path d="M40 50h14M40 60h10M40 70h16" stroke-width="2" opacity=".55"/>
-                <path d="M92 44a24 24 0 0 1 0 32" />
-                <path d="M112 32a44 44 0 0 1 0 56" opacity=".7" />
-                <path d="M132 20a66 66 0 0 1 0 80" opacity=".4" />
-                <circle cx="186" cy="60" r="5" fill="currentColor" stroke="none"/>
-                <circle cx="186" cy="60" r="16" opacity=".45"/>
-                <circle cx="186" cy="60" r="28" opacity=".2"/>
-              </g>
-            </svg>
-            <span class="visual-tag">Serverless</span>
-          </a>
-          <div class="proj-body">
-            <div class="proj-head">
-              <h3>ble_jilu</h3>
-              <a class="proj-arrow" href="https://github.com/tuanxc/ble_jilu" target="_blank" rel="noopener" aria-label="查看 ble_jilu 源码">↗</a>
-            </div>
-            <p>BLE 设备自动记录与上报：打开链接即把设备号、蓝牙地址写入 Supabase，自动去重并实时返回设备总数。</p>
-            <ul class="tags small">
-              <li>Node.js</li><li>Vercel</li><li>Supabase</li><li>BLE</li>
-            </ul>
-            <div class="proj-links">
-              <a href="https://ble-jilu.vercel.app" target="_blank" rel="noopener">在线体验 ↗</a>
-              <a href="https://github.com/tuanxc/ble_jilu" target="_blank" rel="noopener">源码 ↗</a>
-            </div>
+        <article class="support-card reveal" style="--d:.08s">
+          <div class="support-top">
+            <span class="support-ico ico-t" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 13a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="3" y="13" width="4" height="6" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="17" y="13" width="4" height="6" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19 19a3 3 0 0 1-3 3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>技术支持</h3>
+            <span class="support-idx">02</span>
           </div>
+          <p>远程协助排查使用问题，诊断思路、数据判读随时可以问。</p>
         </article>
 
-        <article class="proj-card reveal" style="--d:.16s">
-          <a class="proj-visual vis-violet" href="https://github.com/tuanxc/cw-android" target="_blank" rel="noopener" aria-label="查看 cw-android 仓库">
-            <svg viewBox="0 0 240 120" width="240" height="120" aria-hidden="true">
-              <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M62 74 44 90l18 16" />
-                <path d="M96 74l18 16-18 16" />
-                <path d="M86 70l-14 40" opacity=".6"/>
-                <rect x="140" y="26" width="70" height="52" rx="10"/>
-                <path d="M156 26v-6M194 26v-6" opacity=".8"/>
-                <circle cx="163" cy="48" r="3.4" fill="currentColor" stroke="none"/>
-                <circle cx="187" cy="48" r="3.4" fill="currentColor" stroke="none"/>
-                <path d="M160 64c8 6 22 6 30 0" opacity=".8"/>
-              </g>
-            </svg>
-            <span class="visual-tag">Open Source</span>
-          </a>
-          <div class="proj-body">
-            <div class="proj-head">
-              <h3>cw-android</h3>
-              <a class="proj-arrow" href="https://github.com/tuanxc/cw-android" target="_blank" rel="noopener" aria-label="查看 cw-android 仓库">↗</a>
-            </div>
-            <p>《The Busy Coder's Guide To Android Development》随书示例源码（Fork 自 commonsguy/cw-android，Java / Apache-2.0）。</p>
-            <ul class="tags small">
-              <li>Java</li><li>Android</li><li>Fork</li>
-            </ul>
-            <div class="proj-links">
-              <a href="https://github.com/tuanxc/cw-android" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
-            </div>
+        <article class="support-card reveal" style="--d:.16s">
+          <div class="support-top">
+            <span class="support-ico ico-o" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="4" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v4l3.5-2-3.5-2Z" fill="currentColor"/><path d="M8 21h8M12 17v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>使用培训</h3>
+            <span class="support-idx">03</span>
           </div>
+          <p>操作视频加一对一讲解，新入行的技师也能快速上手。</p>
+        </article>
+
+        <article class="support-card reveal" style="--d:.24s">
+          <div class="support-top">
+            <span class="support-ico ico-g" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path d="M20 12a8 8 0 1 1-2.3-5.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M20 4v4h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>持续升级</h3>
+            <span class="support-idx">04</span>
+          </div>
+          <p>车型数据与软件功能持续更新，设备常用常新。</p>
         </article>
 
       </div>
 
-      <!-- GitHub 数据条 -->
-      <div class="gh-panel reveal">
-        <div class="gh-left">
-          <span class="gh-label">GITHUB</span>
-          <strong>@tuanxc</strong>
-        </div>
-        <div class="gh-stats">
-          <div class="gh-stat"><b data-count="3" id="statRepos">3</b><span>公开仓库</span></div>
-          <div class="gh-stat"><b data-count="2016" data-plain="1" id="statSince">2016</b><span>加入 GitHub</span></div>
-          <div class="gh-stat"><b id="statFans">—</b><span>关注者</span></div>
-          <div class="gh-stat"><b id="statStars">—</b><span>获得 Star</span></div>
-        </div>
-        <a class="btn btn-ghost gh-btn" href="https://github.com/tuanxc?tab=repositories" target="_blank" rel="noopener">查看全部仓库 <span aria-hidden="true">↗</span></a>
+      <div class="fit-strip reveal">
+        <span class="fit-label">适用客户</span>
+        <ul class="fit-list">
+          <li>综合修理厂</li>
+          <li>新能源专修店</li>
+          <li>品牌 4S 店售后</li>
+          <li>汽修院校</li>
+          <li>电池维修中心</li>
+        </ul>
       </div>
     </section>
 
-    <!-- 04 联系 -->
-    <section class="section" id="contact">
+    <!-- 04 关于我们 -->
+    <section class="section" id="about">
       <div class="section-head reveal">
         <span class="sec-no">04</span>
-        <h2>联系我</h2>
+        <h2>关于途安修车</h2>
         <span class="sec-line" aria-hidden="true"></span>
       </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="reveal">
+            <strong>途安修车</strong>专注于<strong>新能源汽车诊断设备</strong>与检测工具，产品围绕电池包、电机电控、车载充电机、电动压缩机等新能源核心系统展开，帮助修理厂与技师把“看不见”的三电故障，变成“看得懂”的数据。
+          </p>
+          <p class="reveal" style="--d:.06s">
+            我们相信，好用的诊断仪不只是能读出故障码——更要让技师看懂数据、找对方向、一次修好。所以在提供设备的同时，我们也持续整理和分享实用的汽车诊断知识。
+          </p>
+          <div class="about-points">
+            <div class="point reveal" style="--d:.1s">
+              <span class="point-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3l7 4v5c0 4.4-3 8.2-7 9-4-.8-7-4.6-7-9V7l7-4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div><strong>专注新能源</strong><span>只做与新能源汽车诊断相关的事，贴近一线维修场景</span></div>
+            </div>
+            <div class="point reveal" style="--d:.18s">
+              <span class="point-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 12h4l2-6 4 12 2-6h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div><strong>实战导向</strong><span>功能和内容围绕真实排障流程设计，不做花哨的摆设</span></div>
+            </div>
+            <div class="point reveal" style="--d:.26s">
+              <span class="point-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 21s-7-4.6-7-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 16.4 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              </span>
+              <div><strong>长期陪伴</strong><span>交付设备只是开始，技术支持与培训一直在</span></div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="flow-card reveal" style="--d:.12s" aria-label="服务流程">
+          <h3 class="flow-title">合作流程</h3>
+          <ol class="flow-list">
+            <li><span class="flow-no">01</span><div><strong>需求沟通</strong><span>了解你的业务类型、常修车型与预算</span></div></li>
+            <li><span class="flow-no">02</span><div><strong>方案选型</strong><span>推荐合适的设备组合，给出报价</span></div></li>
+            <li><span class="flow-no">03</span><div><strong>交付培训</strong><span>设备交付 + 操作讲解，上手就会用</span></div></li>
+            <li><span class="flow-no">04</span><div><strong>售后支持</strong><span>远程技术支持 + 软件与车型数据更新</span></div></li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 05 联系我们 -->
+    <section class="section" id="contact">
+      <div class="section-head reveal">
+        <span class="sec-no">05</span>
+        <h2>联系我们</h2>
+        <span class="sec-line" aria-hidden="true"></span>
+      </div>
+
       <div class="contact-card reveal">
         <div class="contact-copy">
-          <h3>有车载诊断或工具开发的想法？<br /><span class="grad">聊聊。</span></h3>
-          <p>无论是项目合作、技术交流，还是发现了我代码里的 Bug，都欢迎通过邮件或 GitHub 找到我。</p>
+          <h3>选型、报价、技术支持，<br /><span class="grad">欢迎联系途安修车。</span></h3>
+          <p>告诉我们你的车型结构与维修业务，我们会为你推荐合适的诊断设备，并提供报价与技术支持方案。</p>
         </div>
         <div class="contact-actions">
           <div class="mail-row">
             <span class="mail-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="contact-label">销售热线</span>
+            <code>待补充</code>
+          </div>
+          <div class="mail-row">
+            <span class="mail-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-5.3A8.4 8.4 0 1 1 21 11.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            </span>
+            <span class="contact-label">客服微信</span>
+            <code>待补充</code>
+          </div>
+          <div class="mail-row">
+            <span class="mail-ico" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
-            <code id="mailText">dongjian7867@126.com</code>
-            <button class="copy-btn" id="copyMail" type="button">复制邮箱</button>
+            <span class="contact-label">电子邮箱</span>
+            <code>待补充</code>
           </div>
-          <a class="mail-row link-row" href="https://github.com/tuanxc" target="_blank" rel="noopener">
-            <span class="mail-ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .26.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor"/></svg>
-            </span>
-            <code>github.com/tuanxc</code>
-            <span class="copy-btn ghost-btn" aria-hidden="true">前往 ↗</span>
-          </a>
         </div>
       </div>
     </section>
@@ -349,14 +568,13 @@
 
   <footer class="footer">
     <div class="footer-inner">
-      <span>© <span id="year">2026</span> tuanxc</span>
-      <span class="footer-mid" aria-hidden="true">— 0x7E0 · 02 3E 00 —</span>
+      <span>© <span id="year">2026</span> 途安修车 · 新能源汽车诊断设备</span>
+      <span class="footer-mid" aria-hidden="true">— 途安修车 · 让诊断更简单 —</span>
       <a href="#top" class="footer-top">回到顶部 ↑</a>
     </div>
   </footer>
 
   <button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="main.js"></script>
 </body>

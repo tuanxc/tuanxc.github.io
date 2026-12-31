@@ -1,5 +1,5 @@
 /* ==========================================================================
-   tuanxc · 个人主页交互脚本（无任何第三方依赖）
+   途安修车 · 公司官网交互脚本（无任何第三方依赖）
    ========================================================================== */
 (function () {
   'use strict';
@@ -69,7 +69,7 @@
   /* ---------- 导航高亮当前区块 ---------- */
   var navMap = {};
   $$('#navLinks a[data-nav]').forEach(function (a) { navMap[a.getAttribute('data-nav')] = a; });
-  var sections = ['about', 'skills', 'projects', 'contact'].map(function (id) { return document.getElementById(id); }).filter(Boolean);
+  var sections = ['products', 'knowledge', 'support', 'about', 'contact'].map(function (id) { return document.getElementById(id); }).filter(Boolean);
   if ('IntersectionObserver' in window && sections.length) {
     var navObs = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
@@ -95,6 +95,17 @@
   } else {
     revealEls.forEach(function (el) { el.classList.add('in'); });
   }
+
+  /* ---------- 诊断知识：展开 / 收起 ---------- */
+  $$('.know-toggle').forEach(function (btn) {
+    var card = btn.closest ? btn.closest('.know-card') : btn.parentNode;
+    if (!card) return;
+    btn.addEventListener('click', function () {
+      var open = card.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.innerHTML = open ? '收起 <span aria-hidden="true">↑</span>' : '阅读全文 <span aria-hidden="true">↓</span>';
+    });
+  });
 
   /* ---------- Hero：CAN 总线波形画布 ---------- */
   (function initSignalCanvas() {
@@ -240,7 +251,7 @@
     });
   })();
 
-  /* ---------- 终端打字动画 ---------- */
+  /* ---------- 诊断演示：终端打字动画 ---------- */
   (function initTerminal() {
     var wrap = $('#terminal');
     var codeEl = $('#termCode');
@@ -248,14 +259,14 @@
     if (!wrap || !codeEl) return;
 
     var lines = [
-      { cls: 'tl-cmd', text: 'can-monitor --channel can0 --baud 500000' },
-      { cls: 'tl-dim', text: '[ init ]  can0 已连接 · 速率 500 kbit/s · 车型配置加载完成' },
-      { cls: 'tl-dim', text: '[ req  ]  7E0  02 01 00   →  请求动力系统实时数据' },
-      { cls: 'tl-info', text: '[ resp ]  7E8  06 41 00 BE 1F A8 13   ←  支持 24 项 PID' },
-      { cls: 'tl-dim', text: '[ scan ]  正在读取故障码 ...' },
-      { cls: 'tl-ok', text: '[ scan ]  完成：检出 0 个故障码' },
-      { cls: 'tl-warn', text: '[ bus  ]  总线负载 31% · 错误帧 0 · 已稳定运行' },
-      { cls: 'tl-ok', text: '✔ 诊断会话已建立，等待下一条指令' }
+      { cls: 'tl-cmd', text: 'tuan-diag --system BMS --scan' },
+      { cls: 'tl-dim', text: '[ 连接 ]  VCI 已接入 · CAN 500 kbit/s · 车型识别成功' },
+      { cls: 'tl-info', text: '[ 读码 ]  BMS 系统：检出 1 个故障码  P0AA6 高压系统绝缘故障' },
+      { cls: 'tl-dim', text: '[ 数据 ]  总电压 386.5 V · SOC 62% · SOH 96%' },
+      { cls: 'tl-info', text: '[ 数据 ]  单体最高 3.987 V · 最低 3.975 V · 压差 12 mV' },
+      { cls: 'tl-ok', text: '[ 结论 ]  压差正常 · 绝缘电阻 1200 MΩ' },
+      { cls: 'tl-warn', text: '[ 提示 ]  已生成检测报告，可一键导出' },
+      { cls: 'tl-ok', text: '✔ 诊断完成' }
     ];
 
     function renderAll() {
@@ -313,106 +324,19 @@
     }
   })();
 
-  /* ---------- 头像卡片微倾（仅精确指针设备） ---------- */
+  /* ---------- 诊断仪界面卡片微倾（仅精确指针设备） ---------- */
   (function initTilt() {
-    var card = $('#avatarCard');
-    var stage = $('.avatar-stage');
+    var card = $('#deviceCard');
+    var stage = $('.device-stage');
     if (!card || !stage || !finePointer || prefersReduced) return;
     stage.addEventListener('mousemove', function (e) {
       var r = stage.getBoundingClientRect();
       var px = (e.clientX - r.left) / r.width - 0.5;
       var py = (e.clientY - r.top) / r.height - 0.5;
-      card.style.transform = 'perspective(900px) rotateY(' + (px * 14).toFixed(2) + 'deg) rotateX(' + (-py * 14).toFixed(2) + 'deg) translateZ(6px)';
+      card.style.transform = 'perspective(900px) rotateY(' + (px * 12).toFixed(2) + 'deg) rotateX(' + (-py * 12).toFixed(2) + 'deg) translateZ(6px)';
     });
     stage.addEventListener('mouseleave', function () {
       card.style.transform = '';
-    });
-  })();
-
-  /* ---------- GitHub 数据（实时拉取，失败则保留静态兜底） ---------- */
-  (function initGitHubStats() {
-    if (!window.fetch) return;
-    var elRepos = $('#statRepos');
-    var elSince = $('#statSince');
-    var elFans = $('#statFans');
-    var elStars = $('#statStars');
-    if (!elRepos) return;
-
-    function animateTo(el, to) {
-      if (!el) return;
-      var from = parseInt(el.textContent.replace(/[^\d]/g, ''), 10);
-      if (isNaN(from)) from = 0;
-      if (prefersReduced || from === to) { el.textContent = String(to); return; }
-      var start = null, dur = 900;
-      function tick(now) {
-        if (start === null) start = now;
-        var p = Math.min((now - start) / dur, 1);
-        var eased = 1 - Math.pow(1 - p, 3);
-        el.textContent = String(Math.round(from + (to - from) * eased));
-        if (p < 1) window.requestAnimationFrame(tick);
-      }
-      window.requestAnimationFrame(tick);
-    }
-
-    var headers = { 'Accept': 'application/vnd.github+json' };
-    Promise.all([
-      fetch('https://api.github.com/users/tuanxc', { headers: headers }).then(function (r) { return r.ok ? r.json() : null; }),
-      fetch('https://api.github.com/users/tuanxc/repos?per_page=100&sort=updated', { headers: headers }).then(function (r) { return r.ok ? r.json() : null; })
-    ]).then(function (res) {
-      var user = res[0];
-      var repos = res[1];
-      if (user) {
-        animateTo(elRepos, user.public_repos || 0);
-        if (elSince && user.created_at) elSince.textContent = String(new Date(user.created_at).getFullYear());
-        if (elFans) animateTo(elFans, user.followers || 0);
-      }
-      if (Array.isArray(repos)) {
-        var stars = repos.reduce(function (sum, r) { return sum + (r.stargazers_count || 0); }, 0);
-        animateTo(elStars, stars);
-      }
-    }).catch(function () { /* 离线或限流：保留静态内容 */ });
-  })();
-
-  /* ---------- 复制邮箱 ---------- */
-  (function initCopyMail() {
-    var btn = $('#copyMail');
-    var mailEl = $('#mailText');
-    var toast = $('#toast');
-    if (!btn || !mailEl || !toast) return;
-    var timer = 0;
-
-    function showToast(msg) {
-      toast.textContent = msg;
-      toast.classList.add('show');
-      window.clearTimeout(timer);
-      timer = window.setTimeout(function () { toast.classList.remove('show'); }, 2200);
-    }
-
-    function fallbackCopy(text) {
-      var ta = document.createElement('textarea');
-      ta.value = text;
-      ta.setAttribute('readonly', '');
-      ta.style.position = 'fixed';
-      ta.style.left = '-9999px';
-      document.body.appendChild(ta);
-      ta.select();
-      var ok = false;
-      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
-      document.body.removeChild(ta);
-      return ok;
-    }
-
-    btn.addEventListener('click', function () {
-      var text = mailEl.textContent.trim();
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function () {
-          showToast('邮箱已复制到剪贴板 ✓');
-        }).catch(function () {
-          showToast(fallbackCopy(text) ? '邮箱已复制到剪贴板 ✓' : '复制失败，请手动复制');
-        });
-      } else {
-        showToast(fallbackCopy(text) ? '邮箱已复制到剪贴板 ✓' : '复制失败，请手动复制');
-      }
     });
   })();
 
